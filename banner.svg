@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.52" stop-color="#0a2a4a"/>
+      <stop offset="1" stop-color="#0f72a7"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#72d8ff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g opacity="0.12" fill="#9cecff">
+    <circle cx="110" cy="85" r="3"/><circle cx="150" cy="135" r="2"/>
+    <circle cx="220" cy="65" r="2"/><circle cx="260" cy="180" r="3"/>
+    <circle cx="330" cy="115" r="2"/><circle cx="1090" cy="70" r="3"/>
+    <circle cx="1180" cy="150" r="2"/><circle cx="1220" cy="210" r="3"/>
+  </g>
+  <g transform="translate(72 64)" fill="none" stroke="#69d9ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M55 28 12 70l43 42"/>
+    <path d="m93 28 43 42-43 42"/>
+    <path d="m82 15-20 110"/>
+  </g>
+  <text x="210" y="150" fill="url(#text)" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="800">furiadeasgard</text>
+  <text x="214" y="205" fill="#d6effa" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600">Full Stack Developer</text>
+  <text x="214" y="242" fill="#78b9d1" font-family="Consolas, monospace" font-size="21">Web · Mobile · Desktop · JavaScript</text>
+</svg>
