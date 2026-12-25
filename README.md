@@ -1,6 +1,6 @@
 # furiadeasgard
 
-![Banner](./banner.jpg)
+![Banner](./banner.png)
 
 ## Sobre
 
